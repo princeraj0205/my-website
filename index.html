@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prince Raj — Diploma Engineering, 1st Semester</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= GRID BACKDROP ================= -->
+<div class="blueprint-bg" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">PR</span>
+      <span class="brand-text">PRINCE&nbsp;RAJ</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">Profile</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#studymat">Study Material</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <p class="eyebrow"><span class="dot"></span>SHEET&nbsp;NO.&nbsp;001&nbsp;/&nbsp;SEM&nbsp;1</p>
+      <h1 class="hero-title">
+        Building things,<br>
+        <span class="outline-text">one semester</span><br>
+        at a time.
+      </h1>
+      <p class="hero-sub">
+        First-semester Diploma Engineering student from Bihar. Currently drafting
+        <strong>Posturexpert</strong> — an AI lawn-tennis posture analysis engine —
+        while documenting everything I learn along the way.
+      </p>
+      <div class="hero-actions">
+        <a href="#project" class="btn btn-primary">View my project</a>
+        <a href="#studymat" class="btn btn-ghost">Study Material</a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-label">Branch</span>
+          <span class="meta-value">Diploma Engg.</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Semester</span>
+          <span class="meta-value">1st</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">State</span>
+          <span class="meta-value">Bihar</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Status</span>
+          <span class="meta-value status-live">In Progress</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right" aria-hidden="true">
+      <div class="tech-panel">
+        <div class="panel-head">
+          <span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-dot"></span>
+          <span class="panel-title">student_profile.dat</span>
+        </div>
+        <pre class="panel-code">{
+  "name": "Prince Raj",
+  "course": "Diploma Engineering",
+  "semester": 1,
+  "state": "Bihar",
+  "project": "Posturexpert",
+  "phase_assigned": "Phase 3",
+  "status": "learning...",
+  "coffee_level": "critical"
+}</pre>
+        <div class="panel-scan"></div>
+      </div>
+      <svg class="circuit-deco" viewBox="0 0 300 300" aria-hidden="true">
+        <circle cx="40" cy="40" r="4" class="node"/>
+        <circle cx="260" cy="80" r="4" class="node"/>
+        <circle cx="220" cy="240" r="4" class="node"/>
+        <circle cx="60" cy="220" r="4" class="node"/>
+        <path d="M40 40 L150 40 L150 100 L260 100 L260 80" class="wire"/>
+        <path d="M60 220 L60 150 L150 150 L150 200 L220 200 L220 240" class="wire"/>
+      </svg>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span></span>SCROLL</div>
+</header>
+
+<main>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <p class="section-eyebrow">SHEET 002 — PROFILE</p>
+  <h2 class="section-title">Who I Am</h2>
+  <div class="about-grid">
+    <div class="about-card">
+      <h3>Fresher, Fully Committed</h3>
+      <p>
+        I just started my Diploma Engineering journey in Bihar — first semester, first real
+        project, first taste of what building something real actually feels like. I learn fast,
+        ask a lot of questions, and prefer figuring things out by doing rather than just reading.
+      </p>
+    </div>
+    <div class="about-card">
+      <h3>How I Work</h3>
+      <p>
+        Direct instructions, quick iterations, visual feedback. I'd rather ship a rough version
+        and refine it five times than sit and plan for a week. That's how this site got built too.
+      </p>
+    </div>
+    <div class="about-card">
+      <h3>Beyond the Classroom</h3>
+      <p>
+        Big fan of old Bollywood classics — the kind of music that still holds up decades later.
+        I even built a synced lyrics player in Python for one of my favourites, just for fun.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECT ================= -->
+<section class="section section-alt" id="project">
+  <p class="section-eyebrow">SHEET 003 — MAIN PROJECT</p>
+  <h2 class="section-title">Posturexpert <span class="title-sub">/ AI Lawn Tennis Engine</span></h2>
+  <p class="section-lead">
+    A team-built AI system that analyses tennis player posture using pose estimation,
+    biomechanics, and joint-angle detection — across six distinct tennis shots.
+    My responsibility on the team: <strong>Phase 3</strong>.
+  </p>
+
+  <div class="phase-track">
+    <div class="phase-node done">
+      <span class="phase-num">01</span>
+      <span class="phase-name">Data Collection</span>
+    </div>
+    <div class="phase-node done">
+      <span class="phase-num">02</span>
+      <span class="phase-name">Pose Estimation</span>
+    </div>
+    <div class="phase-node active">
+      <span class="phase-num">03</span>
+      <span class="phase-name">Joint Angle Analysis</span>
+      <span class="phase-tag">MY PHASE</span>
+    </div>
+    <div class="phase-node">
+      <span class="phase-num">04</span>
+      <span class="phase-name">Biomechanics Report</span>
+    </div>
+  </div>
+
+  <div class="shot-grid">
+    <div class="shot-card"><span class="shot-icon">🎾</span>Forehand</div>
+    <div class="shot-card"><span class="shot-icon">🎾</span>Backhand</div>
+    <div class="shot-card"><span class="shot-icon">🎾</span>Serve</div>
+    <div class="shot-card"><span class="shot-icon">🎾</span>Volley</div>
+    <div class="shot-card"><span class="shot-icon">🎾</span>Smash</div>
+    <div class="shot-card"><span class="shot-icon">🎾</span>Slice</div>
+  </div>
+  <p class="shot-note">Six shots. Six team members. Every joint angle mapped from real match footage.</p>
+</section>
+
+<!-- ================= STUDY MATERIAL ================= -->
+<section class="section" id="studymat">
+  <p class="section-eyebrow">SHEET 004 — RESOURCES</p>
+  <h2 class="section-title">1st Semester Study Material</h2>
+  <p class="section-lead">Notes, formula sheets and practice sets — organised by subject, updated as I go.</p>
+
+  <div class="subject-grid">
+    <div class="subject-card">
+      <div class="subject-top">
+        <span class="subject-code">MA101</span>
+        <span class="subject-status pending">Notes coming</span>
+      </div>
+      <h3>Mathematics – I</h3>
+      <p>Calculus, matrices, determinants &amp; coordinate geometry basics.</p>
+      <a href="#" class="subject-link">Open notes →</a>
+    </div>
+
+    <div class="subject-card">
+      <div class="subject-top">
+        <span class="subject-code">PH101</span>
+        <span class="subject-status pending">Notes coming</span>
+      </div>
+      <h3>Applied Physics</h3>
+      <p>Mechanics, optics, and measurement fundamentals for engineers.</p>
+      <a href="#" class="subject-link">Open notes →</a>
+    </div>
+
+    <div class="subject-card">
+      <div class="subject-top">
+        <span class="subject-code">CH101</span>
+        <span class="subject-status pending">Notes coming</span>
+      </div>
+      <h3>Applied Chemistry</h3>
+      <p>Material science basics, corrosion, polymers &amp; fuels.</p>
+      <a href="#" class="subject-link">Open notes →</a>
+    </div>
+
+    <div class="subject-card">
+      <div class="subject-top">
+        <span class="subject-code">EE101</span>
+        <span class="subject-status pending">Notes coming</span>
+      </div>
+      <h3>Basic Electrical Engg.</h3>
+      <p>Circuit laws, AC/DC fundamentals, basic machines.</p>
+      <a href="#" class="subject-link">Open notes →</a>
+    </div>
+
+    <div class="subject-card">
+      <div class="subject-top">
+        <span class="subject-code">CS101</span>
+        <span class="subject-status pending">Notes coming</span>
+      </div>
+      <h3>Communication Skills</h3>
+      <p>Technical writing, grammar essentials, presentation skills.</p>
+      <a href="#" class="subject-link">Open notes →</a>
+    </div>
+
+    <div class="subject-card">
+      <div class="subject-top">
+        <span class="subject-code">WS101</span>
+        <span class="subject-status pending">Notes coming</span>
+      </div>
+      <h3>Workshop Practice</h3>
+      <p>Fitting, carpentry, sheet metal &amp; safety practices.</p>
+      <a href="#" class="subject-link">Open notes →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOOLS ================= -->
+<section class="section section-alt" id="tools">
+  <p class="section-eyebrow">SHEET 005 — TOOLS I BUILT</p>
+  <h2 class="section-title">Side Projects &amp; Scripts</h2>
+  <div class="tool-grid">
+    <div class="tool-card">
+      <span class="tool-tag">Python · Tkinter · Pygame</span>
+      <h3>Synced Lyrics Player</h3>
+      <p>
+        A desktop app that plays classic Bollywood songs with time-synced lyrics on screen —
+        built to relearn Python fundamentals while listening to "Mere Saamne Wali Khidki Mein."
+      </p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-tag">Python · ReportLab</span>
+      <h3>Marksheet Generator</h3>
+      <p>
+        A console tool that takes semester marks as input and auto-generates a formatted
+        result sheet with grade and percentage calculation.
+      </p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-tag">Python · ReportLab</span>
+      <h3>Project Documentation PDFs</h3>
+      <p>
+        Styled PDF generators used for Posturexpert's project index and Phase 3
+        documentation — dark, diagram-heavy, presentation-ready.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact-section" id="contact">
+  <p class="section-eyebrow">SHEET 006 — CONTACT</p>
+  <h2 class="section-title">Let's Connect</h2>
+  <p class="section-lead">Open to collaboration, feedback, or just talking about Python and old Hindi songs.</p>
+
+  <div class="contact-grid">
+    <a class="contact-card" href="mailto:princeraj74682@gmail.com">
+      <span class="contact-icon">✉</span>
+      <span class="contact-label">Email</span>
+      <span class="contact-value">princeraj74682@gmail.com</span>
+    </a>
+    <a class="contact-card" href="tel:+916200915945">
+      <span class="contact-icon">☎</span>
+      <span class="contact-label">Mobile</span>
+      <span class="contact-value">+91 62009 15945</span>
+    </a>
+    <div class="contact-card">
+      <span class="contact-icon">📍</span>
+      <span class="contact-label">Location</span>
+      <span class="contact-value">Bihar, India</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="brand-mark small">PR</span>
+    <p>© 2026 Prince Raj — Diploma Engineering, 1st Semester. Built while learning.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
